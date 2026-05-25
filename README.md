@@ -17,3 +17,7 @@ OTHERS:
 2) Layout.jsx
 3) Shadcn Configuration
 4) Routes (App-routing)
+
+==== usePathname Next.js mein current URL ka path lene ke liye use hota hai.
+
+==== use cn where you want to use javascript functionality + styling (it makes syntax easier)
